@@ -69,7 +69,12 @@ describe("noteDraft", () => {
   it("does not allow saving a cleared box over an existing note", () => {
     const result = draft({ draft: "", saved });
     expect(result.canSave).toBe(false);
-    expect(result.status).toEqual({ kind: "unsaved" });
+    expect(result.status).toEqual({ kind: "empty" });
+  });
+
+  it("explains a cleared box ahead of an older server error", () => {
+    const result = draft({ draft: "  ", saved, error: "Nope" });
+    expect(result.status).toEqual({ kind: "empty" });
   });
 
   it("marks an edit to the saved note as unsaved", () => {

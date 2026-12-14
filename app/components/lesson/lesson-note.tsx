@@ -98,6 +98,12 @@ function NoteStatusLine({ status }: { status: NoteStatus }) {
           Too long to save. Trim it down first.
         </span>
       );
+    case "empty":
+      return (
+        <span className="text-xs text-muted-foreground">
+          A note can't be blank. Write something to save it.
+        </span>
+      );
     case "unsaved":
       return (
         <span className="text-xs text-muted-foreground">Unsaved changes</span>
