@@ -149,6 +149,10 @@
       "files": [
         "app/components/comment-thread.tsx",
         "app/components/dev-ui.tsx",
+        "app/components/lesson/curriculum-sidebar.tsx",
+        "app/components/lesson/full-lesson.tsx",
+        "app/components/lesson/locked-lesson.tsx",
+        "app/components/lesson/quiz-section.tsx",
         "app/components/monaco-markdown-editor.tsx",
         "app/components/notification-feed.tsx",
         "app/components/sidebar.tsx",
@@ -184,6 +188,7 @@
         "app/routes/instructor.questions.tsx",
         "app/routes/instructor.tsx",
         "app/routes/layout.app.tsx",
+        "app/routes/lesson-viewer/queries.server.ts",
         "app/routes/login.tsx",
         "app/routes/redeem.$code.tsx",
         "app/routes/saved.tsx",
